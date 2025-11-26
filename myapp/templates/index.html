@@ -1,0 +1,58 @@
+html
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MeyvəLand</title>
+  {% load static %}
+  <link rel="stylesheet" href="{% static 'myapp/style.css' %}">
+</head>
+<body>
+
+<header>
+  <div class="logo">MeyvəLand</div>
+  <nav>
+    <a href="#ana">Ana Səhifə</a>
+    <a href="#meyveler">Meyvələr</a>
+    <a href="#elaqe">Əlaqə</a>
+  </nav>
+</header>
+
+<section class="hero" id="ana">
+  <h1>Ən Təzə Meyvələr Buradadır!</h1>
+  <p>Təbii və sağlam məhsullar</p>
+</section>
+
+<section class="section" id="meyveler">
+  <h2>Seçilmiş Meyvələr</h2>
+  <div class="card-container">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg" alt="Alma">
+      <h3>Alma</h3>
+      <p>Vitaminlərlə zəngin, şirin və təravətli.</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg" alt="Banan">
+      <h3>Banan</h3>
+      <p>Enerji mənbəyi, uşaqların sevimlisi.</p>
+    </div>
+    <div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Table_grapes_on_white.jpg" alt="Üzüm">
+      <h3>Üzüm</h3>
+      <p>Şirəli, tünd və dadlı meyvə.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="elaqe">
+  <h2>Bizimlə Əlaqə</h2>
+  <p>Email: info@meyveland.az</p>
+</section>
+
+<footer>
+  © 2025 MeyvəLand. Bütün hüquqlar qorunur.
+</footer>
+
+</body>
+</html>
